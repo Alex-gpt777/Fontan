@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqua-Service | Обслуживание и ремонт бассейнов и СПА</title>
+    <meta name="description"
+        content="Профессиональное обслуживание и ремонт аква-зон под ключ. Бассейны, фонтаны, пруды, сауны.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Block 1: Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AQUA SERVICE</div>
+                <ul class="menu">
+                    <li class="has-dropdown">
+                        <a href="#services">Услуги</a>
+                        <ul class="dropdown">
+                            <li><a href="#">Обслуживание бассейнов</a></li>
+                            <li><a href="#">Чистка прудов и водоемов</a></li>
+                            <li><a href="#">Сервис бань и саун</a></li>
+                            <li><a href="#">Ремонт СПА и джакузи</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#prices">Цены</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#about">О компании</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+                <div class="header-contacts">
+                    <a href="tel:+7XXX" class="phone">+7 (XXX) XXX-XX-XX</a>
+                    <span style="display:block; font-size: 12px; color: var(--text-muted);">Ежедневно с 9:00 до
+                        21:00</span>
+                    <button class="btn btn-outline" style="padding: 10px 20px; margin-top: 5px; font-size: 12px;"
+                        onclick="openModal()">Вызвать мастера</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Block 2: Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Профессиональное обслуживание и ремонт аква-зон и СПА-комплексов под ключ</h1>
+                <p>Берем на себя всю рутину: от чистки частных бассейнов и прудов до сервиса общественных саун и
+                    фонтанов. Лицензированные мастера. Выезд в день заявки.</p>
+                <div class="hero-btns">
+                    <a href="#quiz" class="btn btn-primary">Рассчитать стоимость обслуживания</a>
+                </div>
+                <div class="features-mini">
+                    <div class="feature-mini-item"><span>🛡️</span> Работаем по договору</div>
+                    <div class="feature-mini-item"><span>🧪</span> Своя химия и запчасти</div>
+                    <div class="feature-mini-item"><span>✅</span> Гарантия на ремонт</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 3: Services -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 style="text-align:center; font-size: 36px; margin-bottom: 50px;">Что мы обслуживаем и ремонтируем?</h2>
+            <div class="service-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('service_pool_cleaning_1770159939411.png')">
+                    </div>
+                    <div class="service-info">
+                        <h3>БАССЕЙНЫ</h3>
+                        <p>Комплексный уход за частными и спортивными бассейнами.</p>
+                        <ul class="service-list">
+                            <li>Ремонт оборудования</li>
+                            <li>Чистка чаши</li>
+                            <li>Диагностика воды</li>
+                            <li>Консервация на зиму</li>
+                        </ul>
+                        <a href="#" class="btn-link"
+                            style="color: var(--turquoise); font-weight: 700; text-decoration: none;">Подробнее о
+                            бассейнах →</a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-img"
+                        style="background-image: url('service_pond_maintenance_1770159968881.png')"></div>
+                    <div class="service-info">
+                        <h3>ПРУДЫ И ФОНТАНЫ</h3>
+                        <p>Эстетика вашего ландшафта без цветения воды и ила.</p>
+                        <ul class="service-list">
+                            <li>Чистка прудов (илосос)</li>
+                            <li>Ремонт насосов фонтанов</li>
+                            <li>Подготовка к сезону</li>
+                        </ul>
+                        <a href="#" class="btn-link"
+                            style="color: var(--turquoise); font-weight: 700; text-decoration: none;">Подробнее о
+                            водоемах →</a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('service_sauna_repair_1770159954053.png')">
+                    </div>
+                    <div class="service-info">
+                        <h3>БАНИ И САУНЫ</h3>
+                        <p>Безопасность и исправность парных.</p>
+                        <ul class="service-list">
+                            <li>Диагностика печей</li>
+                            <li>Замена камней</li>
+                            <li>Обработка полков</li>
+                            <li>Ремонт электрики</li>
+                        </ul>
+                        <a href="#" class="btn-link"
+                            style="color: var(--turquoise); font-weight: 700; text-decoration: none;">Подробнее о саунах
+                            →</a>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('hero_pool_background_1770159926195.png')">
+                    </div>
+                    <div class="service-info">
+                        <h3>СПА И ДЖАКУЗИ</h3>
+                        <p>Ремонт гидромассажного оборудования любой сложности.</p>
+                        <ul class="service-list">
+                            <li>Промывка форсунок</li>
+                            <li>Ремонт блоков управления</li>
+                            <li>Дезинфекция</li>
+                        </ul>
+                        <a href="#" class="btn-link"
+                            style="color: var(--turquoise); font-weight: 700; text-decoration: none;">Подробнее о СПА
+                            →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 4: Problems & Solutions -->
+    <section class="section problems">
+        <div class="container">
+            <h2 style="text-align:center; font-size: 36px; margin-bottom: 50px;">Решаем любые проблемы с оборудованием и
+                водой</h2>
+            <div class="problem-grid">
+                <div class="problem-item">
+                    <h4>Вода позеленела или пахнет хлоркой</h4>
+                    <p>Экспресс-анализ воды, шоковая дезинфекция, настройка станций дозации.</p>
+                </div>
+                <div class="problem-item">
+                    <h4>Не работает подогрев или гидромассаж</h4>
+                    <p>Диагностика электрики, замена ТЭНов, ремонт плат управления.</p>
+                </div>
+                <div class="problem-item">
+                    <h4>Уходит вода из чаши или пруда</h4>
+                    <p>Поиск протечек спец. оборудованием, герметизация швов, ремонт лайнера.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 5: Trust (updated with license) -->
+    <section id="about" class="section" style="background: #f8fbff;">
+        <div class="container">
+            <h2 style="text-align:center; font-size: 36px; margin-bottom: 50px;">Почему нам доверяют инженерные системы?
+            </h2>
+            <div class="service-grid">
+                <div class="pricing-card" data-reveal>
+                    <h3>Лицензии и допуски</h3>
+                    <p>Все мастера имеют допуски по электробезопасности и сертификаты от производителей оборудования.
+                    </p>
+                    <div class="license-box">
+                        <img src="license_certificate_1770160069912.png" alt="Лицензия" class="license-img">
+                    </div>
+                </div>
+                <div class="pricing-card" data-reveal>
+                    <h3>Штатные мастера</h3>
+                    <p>Мы не агрегатор. К вам приедет наш проверенный сотрудник в форме и со своим инструментом.</p>
+                </div>
+                <div class="pricing-card" data-reveal>
+                    <h3>Свой склад</h3>
+                    <p>Основные запчасти и профессиональная химия всегда в наличии. Вам не нужно ждать детали неделями.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 6: Portfolio -->
+    <section id="portfolio" class="section" style="background: #fff;">
+        <div class="container">
+            <h2 style="text-align:center; font-size: 36px; margin-bottom: 50px;">Примеры наших работ</h2>
+            <div class="portfolio-slider">
+                <div class="slider-container" id="slider">
+                    <!-- Slide 1 -->
+                    <div class="slide">
+                        <div class="slide-img" style="background-image: url('portfolio_pond_before_1770160039428.png')">
+                            <span class="slide-label">До</span>
+                        </div>
+                        <div class="slide-img" style="background-image: url('portfolio_pond_after_1770160057033.png')">
+                            <span class="slide-label">После</span>
+                        </div>
+                        <div class="slide-info">
+                            <h3>Чистка декоративного пруда 50 куб.м.</h3>
+                            <p>Выкачка ила, замена фильтров биоплато, очистка камней от налета. Срок: 1 день.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <button onclick="prevSlide()">❮</button>
+                    <button onclick="nextSlide()">❯</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 7: Pricing -->
+    <section id="prices" class="section" style="background: #f0f7ff;">
+        <div class="container">
+            <h2 style="text-align:center; font-size: 36px; margin-bottom: 50px;">Прозрачные тарифы на обслуживание</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Разовый выезд</h3>
+                    <div class="price">от 5 000 ₽</div>
+                    <ul class="service-list" style="text-align:left; list-style:none;">
+                        <li>Диагностика</li>
+                        <li>Мелкий ремонт</li>
+                        <li>Доставка химии</li>
+                    </ul>
+                    <button class="btn btn-outline" style="width:100%">Заказать</button>
+                </div>
+                <div class="pricing-card featured">
+                    <span
+                        style="background: var(--turquoise); color: white; padding: 5px 15px; border-radius: 20px; font-size: 12px; position: absolute; top: -15px; left: 50%; transform: translateX(-50%);">ПОПУЛЯРНЫЙ</span>
+                    <h3>Сезонный</h3>
+                    <div class="price">от 15 000 ₽ / мес</div>
+                    <ul class="service-list" style="text-align:left; list-style:none;">
+                        <li>4 выезда в месяц</li>
+                        <li>Чистка пылесосом</li>
+                        <li>Контроль химии</li>
+                    </ul>
+                    <button class="btn btn-primary" style="width:100%">Заключить договор</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>VIP-Сервис</h3>
+                    <div class="price">Индивидуально</div>
+                    <ul class="service-list" style="text-align:left; list-style:none;">
+                        <li>Круглосуточная поддержка</li>
+                        <li>Гарантия на оборудование</li>
+                        <li>Удаленный мониторинг</li>
+                    </ul>
+                    <button class="btn btn-outline" style="width:100%">Обсудить</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 8: Quiz -->
+    <section id="quiz" class="section">
+        <div class="container">
+            <div class="quiz-box">
+                <h2 style="text-align:center; margin-bottom: 20px;">Получите график обслуживания и смету за 2 минуты
+                </h2>
+                <p style="text-align:center; color: var(--text-muted); margin-bottom: 40px;">Ответьте на 4 вопроса о
+                    вашем объекте и получите бонус: PDF-памятку</p>
+                <div id="quiz-container">
+                    <!-- Quiz Steps will be injected by JS -->
+                    <div class="quiz-step" id="step1">
+                        <h3>1. Что нужно обслуживать?</h3>
+                        <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px;">
+                            <button class="btn btn-outline">Бассейн</button>
+                            <button class="btn btn-outline">Пруд</button>
+                            <button class="btn btn-outline">Сауну</button>
+                            <button class="btn btn-outline">Фонтан</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block 9: Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="color: white; margin-bottom: 20px;">AQUA SERVICE</div>
+                    <p style="color: #999; font-size: 14px;">Профессиональный сервис аква-зон и СПА-комплексов. Работаем
+                        с 2010 года.</p>
+                </div>
+                <div>
+                    <h4>Меню</h4>
+                    <ul style="list-style:none; margin-top: 20px;">
+                        <li><a href="#" style="color: #999; text-decoration:none;">Услуги</a></li>
+                        <li><a href="#" style="color: #999; text-decoration:none;">Цены</a></li>
+                        <li><a href="#" style="color: #999; text-decoration:none;">Портфолио</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <ul style="list-style:none; margin-top: 20px; color: #999;">
+                        <li>+7 (XXX) XXX-XX-XX</li>
+                        <li>info@aqua-service.com</li>
+                        <li>г. Москва, ул. Примерная, 10</li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                style="border-top: 1px solid #333; padding-top: 20px; display: flex; justify-content: space-between; font-size: 12px; color: #666;">
+                <span>© 2026 Aqua-Service. Все права защищены.</span>
+                <a href="#" style="color: #666;">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
